@@ -204,6 +204,8 @@ spring.jpa.show-sql=true
 # Actuator 設定
 management.endpoints.web.exposure.include=*
 management.endpoint.health.show-details=always
+# 確保 Info 端點顯示所有 info.* 屬性，這是 Spring Boot 3.x 的行為，在 Spring Boot 2.x 中不需要這個設定
+management.info.env.enabled=true
 ```
 
 ### 設定檔說明
@@ -217,6 +219,7 @@ spring.jpa.properties.hibernate.format_sql=true
 # Actuator 監控端點
 management.endpoints.web.exposure.include=*
 management.endpoint.health.show-details=always
+# 確保 Info 端點顯示所有 info.* 屬性，這是 Spring Boot 3.x 的行為，在 Spring Boot 2.x 中不需要這個設定
 management.info.env.enabled=true
 
 # 應用程式資訊
